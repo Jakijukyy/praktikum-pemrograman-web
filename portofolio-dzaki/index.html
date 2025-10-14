@@ -1,25 +1,110 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF_8" />
-    <meta name="viewport" content="width-device-width, initial-scale=1.0" />
-    <title>Portofolio Dzaki</title>
+<html lang="end">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>portofolio Dzaki</title>
     <link rel="stylesheet" href="style.css" />
-    <link
-    rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
-    />
-  </head>
-  <body>
-    <header class="main-header">
-      <h1>BELAJAR HTML & CSS</h1>
-      <nav>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+</head>
+</body>
+<header class="main-header">
+    <h1>belajar HTML & CSS</h1>
+    <nav>
         <ul>
-          <li><a href="#content">Home</a></li>
-          <li><a href="#skills">Skill</a></li>  
+            <li><a herf="content">home</a></li>
+            <li><a herf="skills"></a>skills</li>
         </ul>
-      </nav>  
+        <nav>
+</header>
+<main>
+    <section id="content">
+        <h2>TENTANG SAYA:</h2>
+        <div class="about-section">
+            <div class="about text">
+                <h4>HELLO</h4>
+                <h3 id="demo"></h3>
+                <p>DZAKI YOGA</p>
+                <p>
+                    Saya seorang mahasiswa Informatika semester 3 yang memiliki ketertarikan pada dunia pengembangan perangkat lunak, 
+                    jaringan komputer. selama menempuh studi saya telah mempelajari dasar-dasar pemrograman, serta konsep keamanan sistem 
+                    informasi. Saya berkomitmen untuk terus belajar dan mengikuti perkembangan teknologi terbaru, agar dapat berkontribusi
+                    secara nyata dalam dunia IT.
+                </p>
+                <button onclick="showmesage()">klik</button>
+         </div>
+          <div class="about-image">
+         <img src="Dzaki.jpeg" width="250" height="250" alt="DZAKI YOGA" class="hero-img" />
+     </div>
+    </div>
+    </section>
+
+    <section id="skill">
+        <h2>Skills</h2>
+        <div class="skills">
+            <div class="skill">
+                <i class="fab fa-html5"></i>
+                <h3>HTML5</h3>
+                <p>Struktur website</p>
+            </div>
+            <div class="skill">
+                <i class="fab fa-css3-alt"></i>
+                <h3>CSS3</h3>
+                <p>Styling & Layout</p>
+            </div>
+            <div class="skill">
+                <i class="fab fa-js-square"></i>
+                <h3>JavaScript</h3>
+                <p>Interaktivitas</p>
+            </div>
+            <div class="skill">
+                <i class="fab fa-react"></i>
+                <h3>React</h3>
+                <p>UI Framework</p>
+            </div>
+        </div>
+    </section>
+    <!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hubungi Saya</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Selamat Datang di Website Saya</h1>
     </header>
-    <script src="script.js"></script>
-  </body>  
+
+    <main>
+        <section class="contact-form">
+            <h2>Hubungi Saya</h2>
+            <form action="#" method="post">
+                <label for="nama">Nama:</label>
+                <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="Masukkan email Anda" required>
+
+                <label for="pesan">Pesan:</label>
+                <textarea id="pesan" name="pesan" rows="5" placeholder="Tulis pesan Anda di sini..." required></textarea>
+
+                <button type="submit">Kirim</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>2025 praktikum pemrogaman web</p>
+    </footer>
+</body>
 </html>
+
+</main>
+<footer>
+    <p>&copy; 2025 praktikum pemrogaman web</p>
+</footer>
+<script src="script.js"></script>
+</body>
